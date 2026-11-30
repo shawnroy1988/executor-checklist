@@ -1,5 +1,5 @@
 # Free Executor Checklist
 
-Interactive, printable executor checklist by Sage & Ledger Designs. Live: https://shawnroy1988.github.io/executor-checklist/
+Interactive, printable executor checklist by Executor Binder.
 
 General information only, not legal or tax advice.
